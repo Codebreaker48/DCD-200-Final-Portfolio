@@ -11,7 +11,7 @@ I was once oblivious to it, but during my thought processes for this project, I 
 ## Making a Change
 Next, we have our video project. This was the only part of the class that I had felt comfortable with going into, so I was super excited to do this. Our prompt was to make a change, so naturally, I looked to sports. Every week during this summer and fall, I played slowpitch softball in Myrtle. Every week saw me making adjustments to my style of play, looking for just the slightest improvement, so that was my concept for this video.
 
-[Making A Change Video](https://youtu.be/QMTUwuTEyGU)
+[![Making A Change Video](Making-A-Change-SS.png)](https://youtu.be/QMTUwuTEyGU)
 
 To achieve this video, I simply took the shots that I had imagined in my head and put them onto the screen. As strange as that may sound, that's how simple this process was for me. The second I had an idea for a story, I was able to imagine every shot and how they all flowed together. The fact that they all came out exactly how I wanted is amazing, and seeing it all come together was an incredible feeling. The recording process was also shockingly simple. Since I was the only actor, I was able to do exactly what I imagined, so each frame only took 3 shots at most. In the end, I am super proud of this project. 
 ## Circuit Spinner Game
