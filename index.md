@@ -5,7 +5,7 @@ To start this class, we experimented with Markdown and what it was. My only expe
 ## Sports Bar Soundscape
 This project was our very first audio project. The idea was to take the sounds around us and find a way to put them together and share a story. One thing you will find about me is that I love sports. I am a rabid football fan, and I even work at a resturant/bar that features ginormous TVs.  This takes the sounds of my work and shows the viewer what a day in my life as a sports fan and a bar worker looks like. From working, to watching, to celebrating, here is my Sports Bar Soundscape. 
 
-[Sports Bar Soundscape](https://youtu.be/RILVZaxSo6g) 
+[![Sports Bar Soundscape](Soundscape-SS.png)](https://youtu.be/RILVZaxSo6g)
 
 I was once oblivious to it, but during my thought processes for this project, I realized just how many sounds there are at the place I work. I was able to take a recording device to work and simply recorded from different parts of the building to get different sounds to tell that story. I started with a flight at our bar, then to pouring a drink, then to the most important part, watching the game. I was very nervous for this as it was my first time doing any kind of work like this, but I was super happy with how it came out. I especially feel more confident in my ability to edit audio and make sure everything flows as well as possible. 
 ## Making a Change
